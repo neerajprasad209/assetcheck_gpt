@@ -1,0 +1,62 @@
+[
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Air Compressor (Electric)",
+        "manufacturer": "",
+        "model_number": "AC5000E"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Generator (Natural Gas)",
+        "manufacturer": "",
+        "model_number": "NG7500X"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Water Pump (Centrifugal)",
+        "manufacturer": "",
+        "model_number": "WPC-150"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Generator (Standby)",
+        "manufacturer": "",
+        "model_number": "SBY22000"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Air Compressor (Diesel)",
+        "manufacturer": "",
+        "model_number": "DCA375"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Transformer (Power)",
+        "manufacturer": "",
+        "model_number": "PT500KV"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Generator (Marine)",
+        "manufacturer": "",
+        "model_number": "MRN85HD"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Motor (Electric)",
+        "manufacturer": "",
+        "model_number": "EM15HP"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Welding Machine (Arc)",
+        "manufacturer": "",
+        "model_number": "ARC250i"
+    },
+    {
+        "asset_classification_guid2": "",
+        "asset_classification_name": "Generator (Solar)",
+        "manufacturer": "",
+        "model_number": "SOL1800W"
+    }
+]

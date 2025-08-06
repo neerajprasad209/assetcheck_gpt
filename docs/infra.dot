@@ -1,0 +1,10 @@
+digraph INFRA {
+  node [ color = "black", fillcolor = "#E6E6E6", height =1, style = "filled,bold,rounded", fontname = "Arial" ];
+  "AssetCheckGPT" [ label = "AssetCheckGPT
+(Python::Application)", shape =rectangle, fillcolor = "#B7E0FF" ];
+  "Logger" [ label = "Logger
+(Python::Module)", shape =rectangle ];
+  "LogStorage" [ label = "LogStorage
+(FileSystem::Directory)", shape =cylinder, fillcolor = "#FFF5CD" ];
+  "LogStorage" -> "Logger";
+}

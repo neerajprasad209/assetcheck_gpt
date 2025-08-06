@@ -1,0 +1,386 @@
+[
+  {
+    "asset_classification": "Diesel Portable Generator",
+    "manufacturer": "Generac",
+    "model_number": "6864 XD5000E",
+    "product_line": "XD",
+    "source_urls": [
+      "https://www.motion.com/products/sku/07640465?srsltid=AfmBOorw_qIS1H-6mmQl3vc4HnQS-UQZr_M0bF-z_u63f5E-rKFZs1Ed",
+      "https://www.nationwidegenerators.com/generac-xd5000e-watt-diesel-portable-generator-epa-carb-50-state-compliant-6864/?srsltid=AfmBOopaz0UfvC7S6W6UWTifQWP7oKZXg1Ge0k25iGVIk6WZpJUaxCtx",
+      "https://www.amazon.com/Generac-6864-Starting-Portable-Generator/dp/B010T243GU",
+      "https://www.generac.com/residential-products/portable-generators/5000-portable-generator-diesel-electric-start-50st-6864/",
+      "https://www.electricgeneratorsdirect.com/Generac-XD5000E-Portable-Generator/p50700.html"
+    ],
+    "search_snippets": [
+      "6864. 6864. List Price$4,841.73/each. Add to Cart. Overview. Mfr description. 6864 XD5000E DIESEL PORTABLE GENERATOR,. Specifications. Country of Origin. USA.",
+      "This diesel powered portable generator featuring True Power\u2122 Technology, provides less than 5% total harmonic distortion for clean, smooth operation of",
+      "5000-Watt Diesel-Powered Portable Generator - Ideal for Emergency Backup Power and Job Sites - Reliable Power for Demanding Applications - CARB Compliant",
+      "Integrated lifting eye allows for easy transport and security on the jobsite ; 12-gallon fuel tank provides a long run-time of 32.4 hours @ 50% load ; Yanmar LW",
+      "Generac XD Series Residential Diesel Portable Generator; Ideal for emergency backup, jobsites & agricultral applications; 435cc Yanmar LW Series Air-Cooled"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Diesel Portable Generator\",\n  \"manufacturer\": \"Generac\",\n  \"model_number\": \"6864 XD5000E\",\n  \"product_line\": \"XD\"\n}\n```"
+  },
+  {
+    "asset_classification": "Diesel Generator",
+    "manufacturer": "Cummins",
+    "model_number": "6.0HDKAH-1044",
+    "product_line": "QD",
+    "source_urls": [
+      "https://www.electricgeneratorsdirect.com/power/cummins-onan-rv-generators.html",
+      "https://www.coloradostandby.com/main/cummins-onan-generators/rv/diesel?srsltid=AfmBOooE-lPjbJDJuA0kVwi3Ekot1Pr9Sa3o9OHqvY6ys5votRdBH3Q7",
+      "https://norwall.com/brands/onan-rv/",
+      "https://rockymountaingeneratorsupply.com/rv-generators?option=33",
+      "https://www.cummins.com/generators/rv-generators"
+    ],
+    "search_snippets": [
+      "Cummins Onan generators are available in gasoline, propane (LP), and diesel models. Enjoy peace in the great outdoors thanks to quiet generator",
+      "Cummins Onan RV diesel generators are built to deliver quiet, reliable power. Shop a huge selection with free shipping across the U.S. at Colorado Standby.",
+      "Onan RV QD 6000-Watt Diesel Generator Set | 6.0HDKAH-1044. MSRP Price: Regular Price. Norwall's Low Price. $11,648.28.",
+      "8kW Cummins/ Onan RV Quiet Diesel Series Generator Featuring Computer-Controlled Variable Speed Operation Matching Engine Speed to Load Demand, Minimizing Noise",
+      "Onan inverter generators are among the most sophisticated forms of generator power. ... Cummins RV generators are available with diesel, gas and liquid propane"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Diesel Generator\",\n  \"manufacturer\": \"Cummins\",\n  \"model_number\": \"6.0HDKAH-1044\",\n  \"product_line\": \"QD\"\n}\n```"
+  },
+  {
+    "asset_classification": "Generator (Portable)",
+    "manufacturer": "DuroMax",
+    "model_number": "XP12000EH",
+    "product_line": "XP",
+    "source_urls": [
+      "https://www.duromaxpower.com/products/duromax-xp12000eh-dual-fuel-portable-gas-propane-generator?srsltid=AfmBOor95s7VVCvdAgqErt92Pm_fX4Q6u0kHRLSgbAJQrbtA8IFjB5eN",
+      "https://powermowersales.com/duromax-xp12000eh?srsltid=AfmBOor4-cW6LmymSF03N0nCXXsCeA-q1OEkfUiTYXDpsa5mvllHco8a",
+      "https://www.amazon.com/DuroMax-XP12000EH-000-Watt-Portable-Generator/dp/B01M0N8256",
+      "https://www.duromaxpower.com/products/duromax-xp12000e-12000-watt-18-hp-portable-gas-generator?srsltid=AfmBOor4TnEQh44BbK277vezhObuPniVgAy69O1aCMCOp_te7dO5nRX1",
+      "https://www.reddit.com/r/Generator/comments/1jvnyzx/is_duromax_xp12000eh_dual_fuel_a_good_generator/"
+    ],
+    "search_snippets": [
+      "The XP12000EH comes equipped with a wide variety of outlets, including a transfer switch-ready 50 amp outlet. This generator features our MX2 Power Boost,",
+      "12,000 Watt / Run time @ 1/2 load: 8hrs. / Fuel tank capacity: 8.3 gal. DuroMax XP12000EH 12000-Watt 18 HP Portable Hybrid Gas Propane Generator.",
+      "Can the XP12000EH power my house? Yes! With 12,000 peak watts and 9,500 running watts, it powers A/C, refrigerators, and lights. Use a transfer switch or",
+      "With 12,000 watts of power, the XP12000E gasoline generator will keep your whole home running during a storm or power outage. ... DuroMax generators feature an",
+      "The generator is quite large for your described loads, but you'll need to do a bit more research on how much power the well/septic/water"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Generator (Portable)\",\n  \"manufacturer\": \"DuroMax\",\n  \"model_number\": \"XP12000EH\",\n  \"product_line\": \"XP\"\n}\n```"
+  },
+  {
+    "asset_classification": "Diesel Generator",
+    "manufacturer": "Caterpillar",
+    "model_number": "CAT",
+    "product_line": "CAT",
+    "source_urls": [
+      "https://www.cat.com/en_US/products/new/power-systems/electric-power/diesel-generator-sets.html",
+      "https://www.toromontpowersystems.com/electric-power/products/diesel-generators",
+      "https://ponpower.com/en-nl/products/diesel-generators",
+      "https://www.louisianacat.com/new-equipment/power-systems/diesel-generator-sets/",
+      "https://carolinacat.com/power-generation/rental-equipment/power-systems/mobile-generator-sets/"
+    ],
+    "search_snippets": [
+      "Cat diesel generator sets rated 6 to 5,720 ekW (7.5 to 7,150 kVA) for standby or prime power provide efficiency, low fuel consumption and emissions",
+      "Commercial diesel generators ranging from 20 kW up to many 5 MW. Caterpillar gensets offer the highest power density and industry leading reliability.",
+      "Our diesel generators are suitable for applications in various sectors and industries. From the maritime sector and healthcare sector, to data centers and",
+      "View our inventory of used Cat\u00ae Diesel Generator Sets and get the equipment that you need for your next project.",
+      "Available models are capable of generating between 30 kW and 2,000 kW of power. All feature low hours and fuel-efficient diesel engines. Multiple configurations"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Diesel Generator\",\n  \"manufacturer\": \"Caterpillar\",\n  \"model_number\": \"\",\n  \"product_line\": \"CAT\"\n}\n```"
+  },
+  {
+    "asset_classification": "Generator (Portable)",
+    "manufacturer": "Westinghouse",
+    "model_number": "WGen7500",
+    "product_line": "WGen",
+    "source_urls": [
+      "https://westinghouse.com/products/wgen7500-generator?srsltid=AfmBOookMnEyOKyo7d13doFndexA0tH_VAEKF1Uj3sZUNKG7R7UalAt6",
+      "https://westinghouseoutdoorpower.com/products/wgen7500-generator",
+      "https://www.amazon.com/Westinghouse-WGen7500-Portable-Generator-Electric/dp/B01N80F68E",
+      "https://www.homedepot.com/p/Westinghouse-9-500-7-500-Watt-Remote-Start-Gas-Powered-Portable-Generator-with-Transfer-Switch-Outlet-for-Home-Backup-07501/317829768",
+      "https://www.youtube.com/watch?v=KWAV6qrq6N4"
+    ],
+    "search_snippets": [
+      "Perfect as a backup power source at home or a dependable source of portable power \u00b7 7,500 running watts, 9,500 peak watts \u00b7 Runs for up to 11 hours on a 6.6 gal.",
+      "The Westinghouse WGen7500 Generator produces 9500 peak watts and 7500 running watts for up to 16 hrs, featuring Remote Start and a Transfer Switch Ready",
+      "7500 Running Watts and 9500 Peak Watts; Remote Start With Included Key Fob, Electric and Recoil Start; Up to 11 Hours of Run Time on a 6.6 Gallon Fuel Tank",
+      "The Westinghouse WGen9500TFc Tri-Fuel Portable Generator with CO Sensor produces up to 12,500 peak watts and 9,500 running watts, the WGen9500TFc is a tri fuel",
+      "Comments \u00b7 Westinghouse WGen9500 Portable Heavy Duty Generator Review | ST Switch \u00b7 Whole Home Manual Backup Generator Setup For Less Than $1600."
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Generator (Portable)\",\n  \"manufacturer\": \"Westinghouse\",\n  \"model_number\": \"WGen7500\",\n  \"product_line\": \"WGen\"\n}\n```"
+  },
+  {
+    "asset_classification": "Generator (Gas)",
+    "manufacturer": "Honda",
+    "model_number": "EX2400S",
+    "product_line": "EX",
+    "source_urls": [
+      "https://www.hondaindiapower.com/product-detail/ex2400s?srsltid=AfmBOooFFHzULIifgGTLD2fFqtQD7HeYLx8vGV5joLEtXD1aSpX2xNyd",
+      "https://sharpbazaar.com/product/detail/honda-ex2400-generator",
+      "https://www.yantracart.com/industrial/generators/honda-ep1000-portable-generator-850va-clone/?srsltid=AfmBOooFwoREjsC173ic8ePEZ0QxvyVv4QfBxKDpmUTobW-M475gTxqB",
+      "https://www.machinerydukaan.com/products/detail/honda-generator-ex2400-2-1kva-generator-recoil-start?srsltid=AfmBOoow87lSs0vQQ19Xw-4gevoNnHiCkdzcA9Y16m2liPvYq5XGvM8c",
+      "https://cf.hondappsv.com/files/OM/OM000739IND/4MZ38802.pdf"
+    ],
+    "search_snippets": [
+      "Honda EX2400s is a 1.8 kVA Portable Silent Generator with up to 7.6 hours of continuous run. EX2400s comes with a self-start feature.",
+      "Fuel Tank Capacity (L), 9.4. Fuel Type, Unleaded gasoline. Ignition System, Transistorized Magneto. Model, GX160D. Noise Level, 87 dB. Oil Capacity, 0.58 L.",
+      "Specifications ; Fuel Consumption. 9.4 liter ; Fuel Tank Capacity. 1.23ml/hr ; Fuel Type. Petrol ; Model No. EX2400S ; Power Output. 2100 VA.",
+      "The *manual recoil starter* makes it extra convenient & easy to start. ... The Honda Handy Gensets lets you keep an eye on the fuel levels for your convenience.",
+      "Exhaust contains poisonous carbon monoxide, a colorless, odorless gas. Breathing carbon monoxide can cause loss of consciousness and may lead to death. \u2022 If you"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Generator (Gas)\",\n  \"manufacturer\": \"Honda\",\n  \"model_number\": \"EX2400S\",\n  \"product_line\": \"EX\"\n}\n```"
+  },
+  {
+    "asset_classification": "Diesel Generator",
+    "manufacturer": "Atlas Copco",
+    "model_number": "QAS 25 ID T4F",
+    "product_line": "QAS",
+    "source_urls": [
+      "https://www.unitedrentals.com/sales/equipment/power-generation-equipment/generators/2021-atlas-copco-qas-25-id-ft4-diesel-generator-11313577",
+      "https://www.pacwestmachinery.com/inventory/?/listing/for-sale/240268399/2025-atlas-copco-qas25id-towable-generators?dlr=1&locationid=350006503101&settingscrmid=15704209&IsShowroom=1",
+      "https://www.pugetsoundequipment.com/store/products/atlas-copco-qas-25-id-t4f",
+      "https://www.atlascopco.com/en-us/construction-equipment/products/generators-us/small-diesel-generators/qas-25",
+      "https://www.atlascopco.com/content/dam/atlas-copco/local-countries/united-states/documents/ptna-usa/generators/Product%20Reference%20Sheet%20QAS%2025-45%20Id%20T4F%20HOP%20.pdf"
+    ],
+    "search_snippets": [
+      "United Rentals has a used 2021 Atlas Copco QAS 25 ID FT4 Diesel Generator for sale at our 13352 COLERAINE DR, Bolton, ON, L7E 3B3 branch location.",
+      "No matter what type of mining is taking place, Atlas Copco's QAS 25 diesel generator is the best choice as it is portable and can be utilized in remote and",
+      "$23,969.00 \u00b7 Model: QAS 25 ID T4F \u00b7 Isuzu Engine \u00b7 Prime Output: 25 KVA \u00b7 Voltage: 120/240/480 \u00b7 Frequency: 60 Hz \u00b7 Fuel Type: Diesel",
+      "QAS 25 ID T4F with up to 25kva, this mobile generator is built to perform and designed to last. Contact Atlas Copco to get a quote or find a dealer today!",
+      "They are powered by an Isuzu Tier 4 Final, liquid-cooled, four cylinder diesel engine. The units consist of an alternator, diesel engine, cooling system,"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Diesel Generator\",\n  \"manufacturer\": \"Atlas Copco\",\n  \"model_number\": \"QAS 25 ID T4F\",\n  \"product_line\": \"QAS\"\n}\n```"
+  },
+  {
+    "asset_classification": "",
+    "manufacturer": "",
+    "model_number": "XP9000iH",
+    "product_line": "",
+    "source_urls": [],
+    "search_snippets": [],
+    "raw_response": ""
+  },
+  {
+    "asset_classification": "Diesel Generator",
+    "manufacturer": "Caterpillar",
+    "model_number": "XQ125",
+    "product_line": "XQ",
+    "source_urls": [
+      "https://www.rentalworld.com/rental-catalog/party-rentals/power-supply-distribution/diesel-generators/125kva-diesel-towable-generator/",
+      "https://www.genpowerusa.com/diesel-generators/100-kw-perkins-generator-125-kva-three-phase-genpowerusa-gp-p110-60sa/",
+      "https://www.cummins.com/en/in/generators/50-125-kva-diesel-generators",
+      "https://www.westernstatescat.com/power-systems/electric-power/mobile-generator-sets/xq125-100-kw-125-kva-towable-generator/",
+      "https://www.equipmentshare.com/rent/equipment-classes/diesel-generator-100kw125kva"
+    ],
+    "search_snippets": [
+      "125KVA Towable Generator. Top Features. (Tier 3 Diesel); 125 kVA Prime Output; Dependable Portable Power; Quietech Sound Reduction. Engine Specifications.",
+      "Shop for a GP-P110-60SA Diesel Generator with a 100 kW & 125 kVA power rating from Perkins. 100% designed, engineered, assembled, and tested in U.S..",
+      "50 - 125 kVA Diesel Generators. High Fuel Efficiency, Low Emission Levels, 24x7 Service Support. Cummins understands how essential uninterrupted power is for",
+      "The Cat XQ125 is powered by a C 4.4 Tier 4 Final compliant industrial diesel engine offering the perfect balance of durability, efficiency and low emissions.",
+      "Rent Diesel Generator 100kW/125kVA at EquipmentShare. Book online today for state-of-the-art equipment with unparalleled customer support and safety"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Diesel Generator\",\n  \"manufacturer\": \"Caterpillar\",\n  \"model_number\": \"XQ125\",\n  \"product_line\": \"XQ\"\n}\n```"
+  },
+  {
+    "asset_classification": "Portable Inverter Generator",
+    "manufacturer": "A-iPower",
+    "model_number": "SUA3800iED",
+    "product_line": "SUA",
+    "source_urls": [
+      "https://a-ipower.com/products/sua3800ied-3800-watt-inverter-generator",
+      "https://www.amazon.com/Redact-3800-Watt-Generator-Lightweight-Emergency/dp/B0DJ8SBGD9",
+      "https://wenproducts.com/products/wen-56380i-super-quiet-3800-watt-portable-inverter-generator-with-fuel-shut-off?srsltid=AfmBOooaFP_B7pcx5jOeZMqPge4nwa_IQaCLbKpD56mO-446tRPux01V",
+      "https://www.generac.com/residential-products/portable-generators/3800-dual-fuel-portable-generator-8944/",
+      "https://www.wanco.com/product/3800-watt-gas-generator/"
+    ],
+    "search_snippets": [
+      "The A-iPower SUA3800iED Portable Inverter Generator produces up to 3800 starting watts and 3500 running watts(Gasoline), 3500 starting watts and 3200 running",
+      "Powerful Generator:The Redact gasoline generator offers a rated power of 3000W and a peak power of 3800W. \u00b7 Long - lasting Operation: With gasoline as the fuel",
+      "Extremely quiet operation minimizes noise; EPA III and CARB Compliant 212cc 4-stroke OHV engine produces 3800 surge watts and 3400 rated watts with a",
+      "This durable unit features an easy-to-use push button electric start for reliable, hassle-free ignitions with auto-choke (battery included), made for easy",
+      "The Wanco WGC3800 provides 3800 starting watts and 3500 running watts. Powered by a premium Kohler 7hp gasoline engine that meets EPA and CARB standards."
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Portable Inverter Generator\",\n  \"manufacturer\": \"A-iPower\",\n  \"model_number\": \"SUA3800iED\",\n  \"product_line\": \"SUA\"\n}\n```"
+  },
+  {
+    "asset_classification": "Air Compressor (Electric)",
+    "manufacturer": "All Power",
+    "model_number": "AC5000E",
+    "product_line": "AC",
+    "source_urls": [
+      "https://www.ebay.com/itm/315261256223",
+      "https://omnigarage.com/promaxx-ac5000-jump-starter-with-air-compressor-ac5000/ac5000?srsltid=AfmBOoob-MCPYeuXszGdcicTCk15jM0BMb146KStwpaD6rggtkrzSxgv",
+      "https://www.walmart.com/ip/ProMaxx-AC-5000-4-5L-Max-Gas-Engine-Jumper-w-150-Max-Psi-Air-Compressor-Black/13788108649",
+      "https://www.homedepot.com/b/Tools-Air-Compressor-Tools-Air-Compressors/Light-Duty/Oil-Free-Compressor/N-5yc1vZc27pZ1z0p9ciZ1z0v48g",
+      "https://www.homedepot.com/b/Tools-Air-Compressor-Tools-Air-Compressors-Portable-Air-Compressors/Oil-Free-Compressor/N-5yc1vZc9pnZ1z0v48g"
+    ],
+    "search_snippets": [
+      "This air purifier model AC5000E has a powerful blower wheel with three speeds. The unit is made of durable ABS material and comes in a sleek black finish.",
+      "This portable jump starter with a built-in 150 PSI air compressor, can jump start 15 times on a single charge, and save you in roadside emergencies.",
+      "4.5L MAX GAS ENGINE JUMPER WITH BUILT IN 150 MAX PSI AIR COMPRESSOR BLACK. All Power Quietest Air Compressor.",
+      "The 20 Gal. 200 PSI Oil Free Portable Vertical Electric Air Compressor is one of our best-selling air compressors. What features should I look for in a",
+      "1/2 HP Portable Electric Oil-Free Pancake Air Compressor with 25 ft. Air Hose and 11-Piece Inflation Kit by NuMax. What is the horsepower for products available"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Air Compressor (Electric)\",\n  \"manufacturer\": \"All Power\",\n  \"model_number\": \"AC5000E\",\n  \"product_line\": \"AC\"\n}\n```"
+  },
+  {
+    "asset_classification": "Generator (Natural Gas)",
+    "manufacturer": "Westinghouse",
+    "model_number": "BNG7500-D4",
+    "product_line": "WGen",
+    "source_urls": [
+      "https://www.contractorsdirect.com/products/bn-products-bng7500-gas-generator?srsltid=AfmBOorQG2yQz9OOOSAnYsCJ-L47cIRWDSaD6eaeG2sLGzQ3sSUsm-pC",
+      "https://www.bnproducts.com/tools/bng7500-d4-gas-power-generator/",
+      "https://www.costco.com/firman-7500w-running--9400w-peak-tri-fuel-generator-.product.100840185.html",
+      "https://www.homedepot.com/p/Sportsman-7500-Watt-Tri-Fuel-CO-Warning-Shut-off-with-Electric-Start-Runs-on-Natural-Gas-Propane-or-Gasoline-Portable-Generator-807110/319908539",
+      "https://westinghouseoutdoorpower.com/products/wgen7500-generator"
+    ],
+    "search_snippets": [
+      "The BNG7500 is a 7500W Max Gas Generator designed to offer stable power for up to 12 hours at 50% load. Designed with an Automatic Voltage Recognition. Easily",
+      "The BNG7500-D4 Gas Power Generator (7500W-rated) is a portable and EPA & California Air Resources Board Certified (CARB) generator.",
+      "Features: Runs on Gasoline, Propane Fuel or Natural Gas; 9400 Starting Watts / 7500 Running Watts - Gasoline; 8450 Starting Watts / 6750 Running Watts - LPG",
+      "10% less on propane and 20% less on natural gas. This goes for all generators. ... *SURGE WATTS / RUNNING WATTS MAY BE REDUCED BY 20% WHEN USING NATURAL GAS VS",
+      "The Westinghouse WGen7500 Generator produces 9500 peak watts and 7500 running watts for up to 16 hrs, featuring Remote Start and a Transfer Switch Ready"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Generator (Natural Gas)\",\n  \"manufacturer\": \"Westinghouse\",\n  \"model_number\": \"BNG7500-D4\",\n  \"product_line\": \"WGen\"\n}\n```"
+  },
+  {
+    "asset_classification": "Water Pump (Centrifugal)",
+    "manufacturer": "Sealey",
+    "model_number": "WPC150A",
+    "product_line": "WPC",
+    "source_urls": [
+      "https://www.ebay.com/itm/127208935220",
+      "https://www.tooled-up.com/sealey-wpc150-submersible-clean-water-pump/prod/128276/",
+      "https://www.webtrol.com/pc-series-corrosion-resistant-pump.html",
+      "https://www.alibaba.com/product-detail/IS-series-single-stage-end-suction_1600716921613.html",
+      "https://m.facebook.com/110727450312004/posts/horigontal-multi-stage-centrifugal-pumpswpc-happlications-fieldsuitable-for-use-/111725993545483/"
+    ],
+    "search_snippets": [
+      "Sealey Submersible Water Pump Automatic 167L/min 230V WPC150A. Manufactured from corrosion resistant materials with stainless steel motor case and Noryl",
+      "Sealey WPC150 Submersible Clean Water Pump. Sealey Authorised Stockist. Sealey WPC150 Submersible Clean Water Pump. This item has been delisted and is no",
+      "The WEBTROL PC Series Centrifugal is completely corrosion resistant through the use of 316 stainless steel and high impact, glass reinforced Noryl.",
+      "IS Series Single Stage End Suction Copper/Bronze Impeller Centrifugal Water Pump offers simple structure, easy maintenance, and high performance for various",
+      "As a result of their retiability and the fact thet they are easy to use, and suitable for use in applications such as domestic, irrigation and emptying tanks."
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Water Pump (Centrifugal)\",\n  \"manufacturer\": \"Sealey\",\n  \"model_number\": \"WPC150A\",\n  \"product_line\": \"WPC\"\n}\n```"
+  },
+  {
+    "asset_classification": "Standby Generator",
+    "manufacturer": "Generac",
+    "model_number": "SBY22000",
+    "product_line": "Guardian",
+    "source_urls": [
+      "https://www.homedepot.com/p/sets/22000-Watt-Dual-Fuel-Standby-Generator-with-200-AMP-Transfer-Switch-and-Smart-Thermostat-with-Air-Quality-Monitor/337358725",
+      "https://energy.briggsandstratton.com/na/en_us/product-catalog/standby-generators/powerprotect-22kw-standby-generator.html",
+      "https://www.costco.com/honeywell-22kw-home-standby-generator-with-transfer-switch.product.100767860.html",
+      "https://www.championpowerequipment.com/product/201222-22-kw-whole-house-home-standby-generator-and-200a-switch-with-axis-technology/",
+      "https://www.generac.com/residential-products/standby-generators/gaseous/22kw-standby-generator-with-whole-house-switch-wifi-enabled-7043/"
+    ],
+    "search_snippets": [
+      "Generac 22,000-Watt Guardian Series (22 kW) home standby generator is the largest air-cooled home standby generator on the market. Not only does it deliver",
+      "Engineered with NGMax for superior power and performance with convenient hookups for both liquid propane and natural gas.",
+      "200 Amp NEMA 3 Indoor/Outdoor Rated Transfer Switch, Durable All-Weather Aluminum Enclosure, Natural Gas or LP Gas Operation, Wi-Fi Remote Monitoring.",
+      "Champion's 22 kW aXis Home Standby Generator System includes a 200-amp aXis automatic transfer switch. This fully automatic system manages your home's loads",
+      "Standby Generator, 22kW | With Whole House Switch | WiFi Enabled | One of the most powerful air-cooled generators on the market today, the Guardian\u00ae Series"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Standby Generator\",\n  \"manufacturer\": \"Generac\",\n  \"model_number\": \"SBY22000\",\n  \"product_line\": \"Guardian\"\n}\n```"
+  },
+  {
+    "asset_classification": "Diesel Air Compressor",
+    "manufacturer": "ERS CAT",
+    "model_number": "D375P",
+    "product_line": "D",
+    "source_urls": [
+      "https://anacorp.com/mobile-air-compressor-pds375dp-6e1/",
+      "https://www.sunbeltrentals.com/equipment-rental/air-compressors-and-air-tools/375-cfm-150-psi-diesel-air-compressor/0010060/",
+      "https://www.ers-cat.com/equipment/air-compressors/ers-air-compressors/diesel/375cfm-diesel-air-compressor",
+      "https://america.sullair.com/en/products/375-series-t4f-portable-diesel-compressors",
+      "https://idsblast.com/d375pdjd/?srsltid=AfmBOoqTNTuXlPy3YBKkjlZ0P71GzxSht8SrgVxlGqPmzwwScR5aWu8z"
+    ],
+    "search_snippets": [
+      "Missing: DCA375 (Diesel)",
+      "Delivering heavy-duty dependability and automatic features, this 375 CFM 150 PSI diesel air compressor has an exclusive cool-box to help prolong component life.",
+      "ERS CAT offers instrument quality 375 CFM diesel air compressor rentals as a solution to your emergency or planned compressed air needs.",
+      "Crafted for enhanced usability and serviceability, the 375 compressor family has multiple units\u2014including the award-winning 400HH featuring air pressures up to",
+      "Powered by a 140 hp John Deere diesel engine, and this design has two stage air filters and large 40 gallon fuel tank for full shift duty. The D375P is also"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Diesel Air Compressor\",\n  \"manufacturer\": \"ERS CAT\",\n  \"model_number\": \"D375P\",\n  \"product_line\": \"D\"\n}\n```"
+  },
+  {
+    "asset_classification": "",
+    "manufacturer": "",
+    "model_number": "PT500KV",
+    "product_line": "",
+    "source_urls": [],
+    "search_snippets": [],
+    "raw_response": ""
+  },
+  {
+    "asset_classification": "Marine Generator",
+    "manufacturer": "Cummins",
+    "model_number": "MRN85HD",
+    "product_line": "Onan",
+    "source_urls": [
+      "https://www.cummins.com/generators/marine-generators/onan-marine-generators",
+      "https://citimarinestore.com/en/cummins-onan-marine-generators/5133-mdkbn-13-kw.html?srsltid=AfmBOopCZ0TsnErC2he2SMhtVodxzxtmWiwC5f8Dfv_KxvgobsTK1MA4",
+      "https://www.cummins.com/generators/marine-generators",
+      "https://newtecpower.en.made-in-china.com/product-group/DqtTCSpAbHcK/Marine-Generator-catalog-1.html",
+      "https://www.youtube.com/watch?v=9VVNFSH7Gjk"
+    ],
+    "search_snippets": [
+      "Onan marine generators provide reliable power to recreational marine vessels. Designed for comfort and peace of mind.",
+      "13.5 kW Marine Generator, 60 Hz, 1 phase, 120V, 1800 RPM. 4-cylinder, 4-stroke water- cooled Kubota diesel.Self-monitoring capability / network communication.",
+      "Our line of Onan [4 to 195 kW] and C Power [74 to 1230 kW] generator sets are uniquely designed to provide service and emergency power, as well as diesel",
+      "Cheap Price Boat Use Marine 75 Kw Diesel Generator Weichai Engine with Marathon Alternator 90kVA Marine Generator. US $ 6,000-6,400/PieceFOB. MOQ:1 Piece.",
+      "David Strombeck gives us a presentation about the Cummins Onan Marine Generators from the Fort Lauderdale Boat Show. Follow us on Twitter:"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Marine Generator\",\n  \"manufacturer\": \"Cummins\",\n  \"model_number\": \"MRN85HD\",\n  \"product_line\": \"Onan\"\n}\n```"
+  },
+  {
+    "asset_classification": "",
+    "manufacturer": "",
+    "model_number": "EM15HP",
+    "product_line": "",
+    "source_urls": [],
+    "search_snippets": [],
+    "raw_response": ""
+  },
+  {
+    "asset_classification": "Welding Machine (Arc)",
+    "manufacturer": "Tornado",
+    "model_number": "ARC250i LCD",
+    "product_line": "ARC",
+    "source_urls": [
+      "https://www.technosteer.in/eshop/product/esab-arc-250i-single-phase-arc-welding-machine-250-amps/",
+      "https://www.ebay.com/itm/334430339186",
+      "https://weldmaster.blog/product/tornado-arc250i-lcd/",
+      "https://ldgsesabwe.blob.core.windows.net/manuals/InstructionManuals/UniqueRangeIndia/ARC%20250i.pdf",
+      "https://www.youtube.com/watch?v=WWc-eMRssiA"
+    ],
+    "search_snippets": [
+      "Arc 250i is a single-phase Inverter Welding machine designed for heavy duty applications and is designed for continuous welding with 1.6 mm to 5.0 mm welding",
+      "ARC 250i Inverter Welding Machine is a designed for heavy duty applications and is designed for continuous welding wit 4.0 mm welding electrodes. Designed for",
+      "Tornado\u2122 ARC250i LCD are heavy duty, fan cooled, IGBT based inverter controlled power sources meant for MMA / TIG (scratch-start) welding. Robust control panel",
+      "- Use a shield to protect the welding arc in case of excessive air draft. b) Ventilation. Adequate ventilation is recommended at the place of installation. For.",
+      "Esab Arc 200i welding machine full unboxing review and quality test|best welding machine Openjar ideas"
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Welding Machine (Arc)\",\n  \"manufacturer\": \"Tornado\",\n  \"model_number\": \"ARC250i LCD\",\n  \"product_line\": \"ARC\"\n}\n```"
+  },
+  {
+    "asset_classification": "Solar Generator",
+    "manufacturer": "ALLPOWERS",
+    "model_number": "1800W",
+    "product_line": "SOL",
+    "source_urls": [
+      "https://iallpowers.com/collections/r1500-solar-generator-kit-1800w?srsltid=AfmBOoqzTM6zlK6zBmdu1PxA6grX_wRBxRebeIHcam7TNYlxszwdxgQi",
+      "https://www.youtube.com/watch?v=QUs2rqvCsmU",
+      "https://www.amazon.com/Generator-Portable-Included-Emergency-Charging/dp/B0DKJ2M9BD",
+      "https://www.homedepot.com/p/NATURE-S-GENERATOR-1800-Watt-2880W-Peak-Push-Button-Start-Solar-Powered-Portable-Generator-with-One-100W-Solar-Panel-GXNGAU/302876850",
+      "https://www.bluettipower.com/products/ac180?srsltid=AfmBOorEMfB5mZke8WhfT-syAFqjolSI0PzYYSDhxLWJ0bIch83UbWWT"
+    ],
+    "search_snippets": [
+      "Delivering a substantial 1800 watts of continuous power, these solar generators offer a clean, quiet, and portable alternative to traditional gas",
+      "Unleash unlimited power on your overseas adventures (or weeklong trips here in the UK!) with the ALLPOWERS Solar Generator Kit 1800W!",
+      "1800W, 1536Wh Portable Power Station with 200W Solar Panel Included, Solar Powered Generator LiFePO4 (LFP) Battery for RV Camping Outdoor Home Emergency Backup",
+      "Nature's Generator 1800w can run a regular-sized fridge as long as it is within the output capacity of the generator which is 1,800 watts. If you have any",
+      "Stay powered up wherever you go with BLUETTI AC180 Portable Power Station. With 1152Wh capacity perfect for camping, outdoors, and emergencies."
+    ],
+    "raw_response": "```json\n{\n  \"asset_classification\": \"Solar Generator\",\n  \"manufacturer\": \"ALLPOWERS\",\n  \"model_number\": \"1800W\",\n  \"product_line\": \"SOL\"\n}\n```"
+  }
+]
